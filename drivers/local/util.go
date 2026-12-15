@@ -24,7 +24,6 @@ import (
 	"github.com/disintegration/imaging"
 	log "github.com/sirupsen/logrus"
 	ffmpeg "github.com/u2takey/ffmpeg-go"
-	log "github.com/sirupsen/logrus"
 )
 
 const thumbPrefix = "openlist_thumb_"
